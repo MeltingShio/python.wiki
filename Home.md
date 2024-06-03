@@ -16,4 +16,3 @@ print(list[2]) #트
 print(list[3]) #에러
 
 
-https://software-creator.tistory.com/18
